@@ -5,7 +5,7 @@ read -p "Enter Laravel app name: " LARAVEL_APP
 read -p "Enter GitHub repository (git@github.com:user/repo.git): " GITHUB_REPO
 
 APP_PATH="/var/www/$LARAVEL_APP"
-
+mkdir $LARAVEL_APP
 # Clone app
 sudo git clone $GITHUB_REPO $APP_PATH
 
